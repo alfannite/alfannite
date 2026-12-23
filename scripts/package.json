@@ -1,0 +1,12 @@
+{
+  "name": "alfannite-readme-assets",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build-assets.mjs" },
+  "dependencies": {
+    "@fontsource/hanken-grotesk": "^5.0.0",
+    "@fontsource/pixelify-sans": "^5.0.0",
+    "opentype.js": "1.3.4",
+    "simple-icons": "13.21.0"
+  }
+}
