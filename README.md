@@ -3,7 +3,7 @@
 <p>
 <picture>
   <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/alfannite/alfannite/main/assets/header-mobile.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/alfannite/alfannite/main/assets/header.svg" alt="alfannite: Dev, SysAdmin, NetEng">
+  <img width="100%" src="https://raw.githubusercontent.com/alfannite/alfannite/main/assets/header.svg" alt="alfannite: Developer, SysAdmin, NetEngineer">
 </picture>
 </p>
 
@@ -16,15 +16,8 @@
 
 <p>
 <picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/alfannite/alfannite/main/assets/stack-dev-mobile.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/alfannite/alfannite/main/assets/stack-dev.svg" alt="Development: GitHub, AWS, Cloudflare, Go, Node.js, JavaScript, TypeScript, PostgreSQL, Redis, GitHub Actions">
-</picture>
-</p>
-
-<p>
-<picture>
-  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/alfannite/alfannite/main/assets/stack-ops-mobile.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/alfannite/alfannite/main/assets/stack-ops.svg" alt="SysAdmin and Network: Cisco, MikroTik, Linux, Docker, Kubernetes, NGINX, WireGuard, pfSense, Proxmox, Ansible, Prometheus, Grafana">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/alfannite/alfannite/main/assets/stack-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/alfannite/alfannite/main/assets/stack.svg" title="Development: GitHub, AWS, Cloudflare, Go, Node.js, JavaScript, TypeScript, PostgreSQL, Redis, GitHub Actions. SysAdmin and Network: Cisco, MikroTik, Linux, Docker, Kubernetes, NGINX, WireGuard, OPNsense, Proxmox, Ansible, Prometheus, Grafana." alt="Tech stack. Development: GitHub, AWS, Cloudflare, Go, Node.js, JavaScript, TypeScript, PostgreSQL, Redis, GitHub Actions. SysAdmin and Network: Cisco, MikroTik, Linux, Docker, Kubernetes, NGINX, WireGuard, OPNsense, Proxmox, Ansible, Prometheus, Grafana. A pixel T-rex runs across the cards, chased by a bug.">
 </picture>
 </p>
 
