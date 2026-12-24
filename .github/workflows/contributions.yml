@@ -1,0 +1,58 @@
+name: Update 3D contributions
+
+# Rebuilds the contribution city from live GitHub data and stores it on the `output` branch.
+# A commit is made only when the data or the renderer changed. If the data cannot be fetched,
+# the last good images stay in place.
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/build-contributions.mjs
+      - scripts/glyphs.json
+      - .github/workflows/contributions.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: contributions
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/checkout@v4
+        with:
+          ref: output
+          path: dist
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Render from the GitHub GraphQL API
+        run: node scripts/build-contributions.mjs dist
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          PROFILE_LOGIN: ${{ github.repository_owner }}
+
+      - name: Publish if changed
+        working-directory: dist
+        run: |
+          git add contributions.svg contributions-mobile.svg contributions-still.svg contributions.json
+          if git diff --cached --quiet; then
+            echo "Already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update 3D contributions"
+          git push origin HEAD:output
