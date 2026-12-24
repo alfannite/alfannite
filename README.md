@@ -23,21 +23,12 @@
 
 <p>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/alfannite/alfannite/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/alfannite/alfannite/output/github-contribution-grid-snake.svg">
-  <img width="100%" src="https://raw.githubusercontent.com/alfannite/alfannite/output/github-contribution-grid-snake-dark.svg" alt="Snake eating my GitHub contribution graph">
+  <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/alfannite/alfannite/output/contributions-still.svg">
+  <source media="(max-width: 600px)" srcset="https://raw.githubusercontent.com/alfannite/alfannite/output/contributions-mobile.svg">
+  <img width="100%" src="https://raw.githubusercontent.com/alfannite/alfannite/output/contributions.svg" alt="My GitHub contributions over the last year as a 3D city, one tower per day, with a jet flying through it">
 </picture>
 </p>
 
-<img height="165" src="https://github-readme-stats.profile-readme-generator.com/api?username=alfannite&show_icons=true&include_all_commits=true&count_private=true&bg_color=0b0e18&title_color=ffd28c&text_color=c6cfea&icon_color=ffd28c&border_color=2b3350&border_radius=16" alt="GitHub stats">
-<img height="165" src="https://github-readme-stats.profile-readme-generator.com/api/top-langs/?username=alfannite&layout=compact&langs_count=6&bg_color=0b0e18&title_color=ffd28c&text_color=c6cfea&border_color=2b3350&border_radius=16" alt="Top languages">
-
-<img height="165" src="https://streak-stats.demolab.com?user=alfannite&background=0B0E18&border=2B3350&border_radius=16&stroke=2B3350&ring=FFD28C&fire=FFD28C&currStreakLabel=FFD28C&currStreakNum=FBFCFF&sideNums=FBFCFF&sideLabels=C6CFEA&dates=8B97BD" alt="GitHub streak">
-
-<img width="100%" src="https://github-readme-activity-graph.profile-readme-generator.com/graph?username=alfannite&bg_color=0b0e18&color=c6cfea&title_color=ffd28c&line=8fa8ff&point=ffd28c&area_color=8fa8ff&area=true&hide_border=true&radius=16" alt="Contribution activity graph">
-
 <img src="https://count.getloli.com/@:alfannite?theme=nixietube-1&padding=7&scale=0.6&align=top&pixelated=1&darkmode=auto" alt="Profile views">
-
-<sub>Night-sky glass look inspired by <a href="https://21st.dev/@senommu/components/git-hub-sky">GitHub Sky</a> by @senommu</sub>
 
 </div>
